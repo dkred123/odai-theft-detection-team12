@@ -1,0 +1,16 @@
+# 보드마다 setup.sh가 만드는 TensorRT 엔진
+models/*.engine
+# 실행 결과 · 로그 (results/v14_board는 제출 증거라 남김)
+results/*
+!results/v14_board/
+live_results/
+logs_*.log
+*.log
+__pycache__/
+*.pyc
+# 데이터셋 영상은 공개하지 않는다 (공지: 출연자 영상 비공개 · 학기 후 삭제) → 따로 제출
+data/*.mp4
+data/*.mkv
+data/raw/
+# 장소마다 다른 카메라 값
+cam_preset.json

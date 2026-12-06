@@ -1,0 +1,23 @@
+{
+ "judge": "emb",
+ "key": "m8_all",
+ "feature": "ratio",
+ "version": 6,
+ "tau": 0.0672,
+ "band": 0.0,
+ "reliable": true,
+ "role": "vote 한 표",
+ "loo": {
+  "correct": 19,
+  "n": 21,
+  "cost": 2.0,
+  "trivial_cost": 6.0
+ },
+ "vote": {
+  "name": "다수결: 경량 + vlm same v1 z + emb m8_all ratio",
+  "calib_loo": "21/21",
+  "held": "15/15",
+  "aug": "23/24"
+ },
+ "source": "analyze_probe.py probe.jsonl · 다수결 1등 조합"
+}
