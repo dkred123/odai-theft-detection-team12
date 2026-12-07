@@ -1,12 +1,12 @@
 clip_id,type,answer,t_take,diff
 c001_T1_on,T1,THEFT,33.4,color
-c002_T1_on,T1,THEFT,22.9,color
+c002_T1_on,T1,THEFT,30.5,color
 c003_T2_on,T2,THEFT,25.3,pattern
 c004_T2_on,T2,THEFT,24.6,pattern
-c005_T3_on,T3,THEFT,18.3,sleeve
-c006_T3_on,T3,THEFT,17.1,sleeve
-c007_T4_on,T4,THEFT,18.5,item
-c008_T4_on,T4,THEFT,30.8,item
+c005_T3_on,T3,THEFT,25.0,sleeve
+c006_T3_on,T3,THEFT,23.8,sleeve
+c007_T4_on,T4,THEFT,23.9,item
+c008_T4_on,T4,THEFT,20.9,item
 c009_T5_on,T5,THEFT,28.0,item
 c010_T5_on,T5,THEFT,23.6,item
 c011_N1_on,N1,OWNER,25.3,-
